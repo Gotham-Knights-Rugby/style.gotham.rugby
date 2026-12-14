@@ -452,6 +452,30 @@ h3.sub.is-dont { color: var(--danger); }
 .icon-row { display: flex; gap: var(--space-5); align-items: center; justify-content: center; padding: 14px 0; color: var(--navy-700); }
 .bigx { font-size: 22px; color: var(--danger); font-weight: var(--fw-extrabold); flex: none; }
 
+/* ---------------- email signature ---------------- */
+.sig-builder { align-items: start; }
+.sig-form .field { display: block; }
+.sig-form .field + .field { margin-top: var(--space-4); }
+.sig-form .opt { font-weight: var(--fw-regular, 400); color: var(--text-muted); margin-left: 4px; }
+.sig-form input.inp {
+  display: block; width: 100%; font-family: var(--font-body); color: var(--field-text);
+  transition: border-color var(--dur-fast) var(--ease-standard), box-shadow var(--dur-fast) var(--ease-standard);
+}
+.sig-form input.inp::placeholder { color: var(--field-placeholder); opacity: 1; }
+.sig-form input.inp:focus { outline: 0; border-color: var(--gold-500); box-shadow: 0 0 0 3px rgba(254, 197, 38, 0.4); }
+.sig-form .hint { display: block; }
+/* the stage is plain white on purpose: it stands in for an email body */
+.sig-stage {
+  background: #fff; border: 1px dashed var(--border-strong); border-radius: 8px;
+  padding: var(--space-5); min-height: 132px; overflow-x: auto;
+}
+.sig-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: var(--space-4); }
+.sig-status { min-height: 1.5em; margin-top: var(--space-3); font-size: var(--fs-body-sm); color: var(--text-muted); }
+.steps { margin: 0; padding-left: 1.4em; max-width: 70ch; font-size: var(--fs-body-sm); line-height: 1.55; }
+.steps li + li { margin-top: var(--space-2); }
+.steps li::marker { font-family: var(--font-mono); font-weight: 600; color: var(--navy-700); }
+.steps b { color: var(--text-strong); }
+
 /* ---------------- footer ---------------- */
 .back { background: var(--navy-700); color: var(--white); text-align: center; padding-block: var(--space-9); }
 .back .inner { display: flex; flex-direction: column; align-items: center; }

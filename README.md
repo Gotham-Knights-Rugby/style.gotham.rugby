@@ -163,11 +163,11 @@ This repo is both the design system and the published brand guidelines; one entr
 
 | Path | What it is |
 | --- | --- |
-| `index.html`, `site.css`, `site.js` | The club brand guidelines page. |
+| `index.html`, `site.css`, `site.js` | The club brand guidelines page, including the email signature builder (`#signature`). |
 | `drag/` | The Drag / Showtime register: its design guide (`index.html`, `drag.css`, `img/`), `readme.md`, `SKILL.md`, specimen cards, the show poster, the Next Generation template, motion pieces and the render harness. |
 | `styles.css` | The single stylesheet consumers link. Imports the club tokens, then the show's `formats.css`, `motion.css` and `drag.css`. Linkable at `https://style.gotham.rugby/styles.css`. |
 | `tokens/` | CSS custom properties: colors (with `loud` and `drag` themes), typography, spacing, base utilities, patterns, webfonts, output formats, motion. |
-| `assets/` | `logos/` (every mark, SVG + PNG, plus `gotham-knights-logos.zip`), `img/`, `originals/` (the club's untouched exports). |
+| `assets/` | `logos/` (every mark, SVG + PNG, plus `gotham-knights-logos.zip`), `email/` (`signature-logo.png`, hot-linked by every club email signature, so never rename or move it), `img/`, `originals/` (the club's untouched exports). |
 | `components/` | Nine React primitives, each with `.jsx`, `.d.ts`, `.prompt.md` and a specimen card. Compiled to `_ds_bundle.js`. |
 | `ui_kits/website/` | A click-through marketing-site kit built from the primitives. |
 | `guidelines/` | Specimen cards for colors, type, spacing, brand and patterns. |
