@@ -163,7 +163,8 @@ This repo is both the design system and the published brand guidelines; one entr
 
 | Path | What it is |
 | --- | --- |
-| `index.html`, `site.css`, `site.js` | The club brand guidelines page, including the email signature builder (`#signature`). |
+| `index.html`, `site.css`, `site.js` | The club brand guidelines page. |
+| `signature/` | The email signature builder (`index.html`, `signature.js`), at `https://style.gotham.rugby/signature/`. |
 | `drag/` | The Drag / Showtime register: its design guide (`index.html`, `drag.css`, `img/`), `readme.md`, `SKILL.md`, specimen cards, the show poster, the Next Generation template, motion pieces and the render harness. |
 | `styles.css` | The single stylesheet consumers link. Imports the club tokens, then the show's `formats.css`, `motion.css` and `drag.css`. Linkable at `https://style.gotham.rugby/styles.css`. |
 | `tokens/` | CSS custom properties: colors (with `loud` and `drag` themes), typography, spacing, base utilities, patterns, webfonts, output formats, motion. |

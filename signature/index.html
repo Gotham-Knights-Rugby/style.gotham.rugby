@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Email Signature Generator — Gotham Knights RFC</title>
+<meta name="description" content="Build the Gotham Knights RFC email signature: enter your name, pronouns and club role, then copy it straight into Gmail.">
+<link rel="canonical" href="https://style.gotham.rugby/signature/">
+<meta property="og:site_name" content="Gotham Knights RFC Brand Guidelines">
+<meta property="og:title" content="Gotham Knights RFC — Email Signature">
+<meta property="og:description" content="Enter your details and copy the club email signature into Gmail.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://style.gotham.rugby/signature/">
+<meta property="og:image" content="https://style.gotham.rugby/assets/logos/logo-stack-2c.png">
+<meta name="theme-color" content="#0d1d41">
+<link rel="icon" type="image/svg+xml" href="../assets/logos/shield-2c.svg">
+<link rel="apple-touch-icon" href="../assets/logos/shield-2c.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://use.typekit.net" crossorigin>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="sidebar" id="sidebar">
+  <a class="brand" href="../" aria-label="Gotham Knights RFC brand guidelines">
+    <img class="crest" src="../assets/logos/shield-2c.svg" alt="">
+    <img class="word" src="../assets/logos/wordmark-inv.svg" alt="Gotham Knights Rugby Football Club">
+  </a>
+  <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Site">
+    <span class="nav-label">Templates</span>
+    <ul>
+      <li><a href="#signature" class="is-active" aria-current="page">Email signature</a></li>
+    </ul>
+    <span class="nav-label">Guides</span>
+    <ul>
+      <li><a href="../">Brand guidelines</a></li>
+      <li><a href="../#logos">Logo downloads</a></li>
+    </ul>
+  </nav>
+  <div class="sidebar-foot">
+    <a class="btn primary" href="../assets/gotham-knights-logos.zip" download>Download logos</a>
+    <p class="edition">Edition 2026</p>
+  </div>
+</header>
+
+<main class="main" id="main">
+<section class="sec sig-page" id="signature">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">Templates · Club email</p>
+        <h1>Email signature</h1>
+        <hr class="gk-rule">
+        <p class="lead">One signature for everyone who writes from a club address: your name and role in navy, the horizontal lockup, and the two places we send people. Fill in your details, copy, and paste it into Gmail.</p>
+      </header>
+
+      <div class="grid2 mt-6 sig-builder">
+        <form class="cmp sig-form" id="sig-form" autocomplete="on" novalidate>
+          <div class="lab">Your details</div>
+          <div class="dsc">Nothing you type leaves this page.</div>
+          <label class="field">
+            <span class="lbl">Name</span>
+            <input class="inp" id="sig-name" name="name" type="text" autocomplete="name" placeholder="Keith Wood" required>
+          </label>
+          <label class="field">
+            <span class="lbl">Pronouns <span class="opt">optional</span></span>
+            <input class="inp" id="sig-pronouns" name="pronouns" type="text" autocomplete="off" placeholder="they/them">
+          </label>
+          <label class="field">
+            <span class="lbl">Role</span>
+            <input class="inp" id="sig-role" name="role" type="text" autocomplete="organization-title" placeholder="Match Secretary">
+            <span class="hint">Your club role, as you'd say it: "Secretary, Board of Directors".</span>
+          </label>
+          <label class="field">
+            <span class="lbl">Phone <span class="opt">optional</span></span>
+            <input class="inp" id="sig-phone" name="phone" type="tel" autocomplete="tel" placeholder="(212) 555-0142">
+            <span class="hint">Only if you want calls about club business.</span>
+          </label>
+        </form>
+
+        <div class="cmp sig-out">
+          <div class="lab">Your signature</div>
+          <div class="dsc">This is what gets copied, logo included.</div>
+          <div class="sig-stage" id="sig-preview" aria-live="off"></div>
+          <div class="sig-actions">
+            <button class="btn primary" type="button" id="sig-copy">Copy signature</button>
+            <button class="btn ghost" type="button" id="sig-copy-html">Copy HTML</button>
+          </div>
+          <p class="hint sig-status" id="sig-status" role="status"></p>
+        </div>
+      </div>
+
+      <h3 class="sub">Add it to your Gotham Gmail</h3>
+      <ol class="steps">
+        <li>Press <b>Copy signature</b> above.</li>
+        <li>In Gmail on a computer, signed in to your club account, open <b>Settings</b> (the gear) and choose <b>See all settings</b>.</li>
+        <li>On the <b>General</b> tab, scroll to <b>Signature</b>, choose <b>Create new</b> and name it <i>Gotham</i>.</li>
+        <li>Click in the signature box and paste.</li>
+        <li>Under <b>Signature defaults</b>, pick <i>Gotham</i> for both new emails and replies.</li>
+        <li>Scroll to the bottom and choose <b>Save Changes</b>.</li>
+      </ol>
+      <p class="note mt-5">The logo is not attached to your email. It loads from <code>style.gotham.rugby/assets/email/signature-logo.png</code>, so every signature updates if the mark ever changes. Don't swap in a different logo, recolor the text, or add taglines, quotes or extra images: the signature works because everyone's looks the same.</p>
+    </div>
+  </section>
+</main>
+
+<script src="../site.js"></script>
+<script src="signature.js"></script>
+</body>
+</html>

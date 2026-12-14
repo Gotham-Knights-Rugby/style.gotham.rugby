@@ -108,7 +108,7 @@
     </ul>
     <span class="nav-label">Templates</span>
     <ul>
-      <li><a href="#signature">Email signature</a></li>
+      <li><a href="signature/">Email signature</a></li>
     </ul>
   </nav>
   <div class="sidebar-foot">
@@ -1012,65 +1012,6 @@
         <span class="bigx" aria-hidden="true">✕</span>
         <p class="note"><b>Emoji and Unicode are not used as UI icons.</b> The brand's energy comes from type and color, not emoji. Stroke weight stays at 2px to echo the brand stroke; the crest is the only fill mark.</p>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ EMAIL SIGNATURE ============ -->
-  <section class="sec" id="signature">
-    <div class="wrap">
-      <header class="sec-head">
-        <p class="eyebrow">Templates · Club email</p>
-        <h2>Email signature</h2>
-        <hr class="gk-rule">
-        <p class="lead">One signature for everyone who writes from a club address: your name and role in navy, the horizontal lockup, and the two places we send people. Fill in your details, copy, and paste it into Gmail.</p>
-      </header>
-
-      <div class="grid2 mt-6 sig-builder">
-        <form class="cmp sig-form" id="sig-form" autocomplete="on" novalidate>
-          <div class="lab">Your details</div>
-          <div class="dsc">Nothing you type leaves this page.</div>
-          <label class="field">
-            <span class="lbl">Name</span>
-            <input class="inp" id="sig-name" name="name" type="text" autocomplete="name" placeholder="Alex Rivera" required>
-          </label>
-          <label class="field">
-            <span class="lbl">Pronouns <span class="opt">optional</span></span>
-            <input class="inp" id="sig-pronouns" name="pronouns" type="text" autocomplete="off" placeholder="they/them">
-          </label>
-          <label class="field">
-            <span class="lbl">Role</span>
-            <input class="inp" id="sig-role" name="role" type="text" autocomplete="organization-title" placeholder="Match Secretary">
-            <span class="hint">Your club role, as you'd say it: "Secretary, Board of Directors".</span>
-          </label>
-          <label class="field">
-            <span class="lbl">Phone <span class="opt">optional</span></span>
-            <input class="inp" id="sig-phone" name="phone" type="tel" autocomplete="tel" placeholder="(212) 555-0142">
-            <span class="hint">Only if you want calls about club business.</span>
-          </label>
-        </form>
-
-        <div class="cmp sig-out">
-          <div class="lab">Your signature</div>
-          <div class="dsc">This is what gets copied, logo included.</div>
-          <div class="sig-stage" id="sig-preview" aria-live="off"></div>
-          <div class="sig-actions">
-            <button class="btn primary" type="button" id="sig-copy">Copy signature</button>
-            <button class="btn ghost" type="button" id="sig-copy-html">Copy HTML</button>
-          </div>
-          <p class="hint sig-status" id="sig-status" role="status"></p>
-        </div>
-      </div>
-
-      <h3 class="sub">Add it to your Gotham Gmail</h3>
-      <ol class="steps">
-        <li>Press <b>Copy signature</b> above.</li>
-        <li>In Gmail on a computer, signed in to your club account, open <b>Settings</b> (the gear) and choose <b>See all settings</b>.</li>
-        <li>On the <b>General</b> tab, scroll to <b>Signature</b>, choose <b>Create new</b> and name it <i>Gotham</i>.</li>
-        <li>Click in the signature box and paste.</li>
-        <li>Under <b>Signature defaults</b>, pick <i>Gotham</i> for both new emails and replies.</li>
-        <li>Scroll to the bottom and choose <b>Save Changes</b>.</li>
-      </ol>
-      <p class="note mt-5">The logo is not attached to your email. It loads from <code>style.gotham.rugby/assets/email/signature-logo.png</code>, so every signature updates if the mark ever changes. Don't swap in a different logo, recolor the text, or add taglines, quotes or extra images: the signature works because everyone's looks the same.</p>
     </div>
   </section>
 
